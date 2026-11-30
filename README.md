@@ -1,3 +1,7 @@
+<p align="center"><img src="white-dragon.svg" width="96" alt="White Dragon"></p>
+
+> **White Dragon edition** of [poloclub/ganlab](https://github.com/poloclub/ganlab). Original LICENSE and credits retained.
+
 # GAN Lab: An Interactive, Visual Experimentation Tool for Generative Adversarial Networks
 
 By 
